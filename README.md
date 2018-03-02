@@ -3,7 +3,7 @@ InCommon Incident Handling Framework document in asciidoc format
 ## Prerequisites
 1. asciidoctor
 ## Rendering
-###HTML
+### HTML
 asciidoctor main.adoc -o docs/index.html
 git commit docs/index.html
 git push origin master
