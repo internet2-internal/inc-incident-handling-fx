@@ -1,7 +1,9 @@
 # inc-incident-handling-fx
 InCommon Incident Handling Framework document in asciidoc format
 ## Prerequisites
-1. asciidoctor
+1. ruby >=2.1.0
+2. asciidoctor
+3. 
 ## Rendering
 ### HTML
 asciidoctor main.adoc -o docs/index.html
