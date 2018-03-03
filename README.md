@@ -7,12 +7,12 @@ InCommon Incident Handling Framework document in asciidoc format
 ## Rendering
 ### HTML
 `
-asciidoctor main.adoc -o docs/index.html
-git commit docs/index.html
-git push origin master
+asciidoctor main.adoc -o docs/index.html  
+git commit docs/index.html  
+git push origin master  
 `
-To view the rendered HTML, visit: https://github.internet2.edu/pages/internet2/inc-incident-handling-fx/
+To view the rendered HTML, visit: https://github.internet2.edu/pages/internet2/inc-incident-handling-fx/  
 ### PDF
 `
-asciidoctor-pdf main.adoc -o pdf/inc-security-incident-handling-framework.pdf
+asciidoctor-pdf main.adoc -o pdf/inc-security-incident-handling-framework.pdf  
 `
