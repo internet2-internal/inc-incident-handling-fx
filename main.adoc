@@ -12,7 +12,7 @@
 *Repository ID: TI.100.1* +
 *DOI: 10.26869/TI.100.1* +
 *Persistent URL: http://doi.org/10.26869/TI.100.1* +
-*Authors:  Nick Roy* +
+*Authors:  Nicholas Roy* +
 *Publication Date: January 30, 2017* +
 *Sponsor:   InCommon Steering Committee* +
 *Superseded documents:  None* +
