@@ -3,8 +3,8 @@
 == Internet2 Trust and Identity Services Incident Handling Framework
 
 *Prepared by:* Nicholas Roy, Director of Technology and Strategy, InCommon/Internet2 Trust and Identity Services +
-*Version:* 1.4 +
-*Date:* September 5, 2019
+*Version:* 1.5 +
+*Date:* September 26, 2019
 
 
 
@@ -35,7 +35,8 @@
 |Publication|Revisions from Internet2 General Counsel|January 30, 2017|1.1|Nicholas Roy
 |Publication|Revisions to fix typos and add document repository information|February 27, 2018|1.2|Nicholas Roy
 |Draft|Support other InCommon services|July 15, 2019|1.3|Nicholas Roy
-|Draft|Changed from InCommon to Internet2 Trust and Identity Services|September 5, 2019|1.4|Nicholas Roy|
+|Draft|Changed from InCommon to Internet2 Trust and Identity Services|September 5, 2019|1.4|Nicholas Roy
+|Draft|Added language about who can declare an incident|September 26, 2019|1.5|Nicholas Roy|
 |===
 
 <<<
@@ -106,7 +107,7 @@ Upon receipt of information about a possible security threat to an Internet2 Tru
 
 Roles 1-4 make up the standing CSIRT, with all roles under 5 filled on an as-needed basis.
 
-. CSIRT Executive Sponsor, typically the Internet2 Vice President for Trust and Identity Services
+. CSIRT Executive Sponsor, typically the Internet2 Vice President for Trust and Identity Services. Only this role can declare an incident, in consultation with a lead named by this role.
 . Incident Lead, typically an Internet2 Security Lead
 . Incident Communications Representative, typically an Internet2 marketing and communication director
 . REN-ISAC liaison
