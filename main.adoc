@@ -36,7 +36,7 @@
 |Publication|Revisions to fix typos and add document repository information|February 27, 2018|1.2|Nicholas Roy
 |Draft|Support other InCommon services|July 15, 2019|1.3|Nicholas Roy
 |Draft|Changed from InCommon to Internet2 Trust and Identity Services|September 5, 2019|1.4|Nicholas Roy
-|Draft|Added language about who can declare an incident|September 26, 2019|1.5|Nicholas Roy|
+|Draft|Added language about who can declare an incident|September 26, 2019|1.5|Nicholas Roy
 |Draft|Added information about PGP key usage|February 17, 2020|1.6|Nicholas Roy|
 |===
 
