@@ -10,7 +10,7 @@
 
 *Document Title: Internet2 Trust and Identity Services Security Incident Handling Framework* +
 *Repository ID: TI.100.2* +
-*DOI: 10.26869/TI.100.1* +
+*DOI: 10.26869/TI.100.2* +
 *Persistent URL: http://doi.org/10.26869/TI.100.2[http://doi.org/10.26869/TI.100.2]* +
 *Authors: Nicholas Roy* +
 *Publication Date: February 19, 2020* +
