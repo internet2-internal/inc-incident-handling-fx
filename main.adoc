@@ -2,9 +2,9 @@
 :closing-bracket: &#93;
 == Internet2 Trust and Identity Services Incident Handling Framework
 
-*Prepared by:* Nicholas Roy, Director of Technology and Strategy, InCommon/Internet2 Trust and Identity Services +
-*Version:* 1.6 +
-*Date:* February 17, 2020
+*Prepared by:* Nicole Roy, Director of Technology and Strategy, InCommon/Internet2 Trust and Identity Services +
+*Version:* 1.7 +
+*Date:* February 24, 2021
 
 
 
@@ -12,14 +12,14 @@
 *Repository ID: TI.100.2* +
 *DOI: 10.26869/TI.100.2* +
 *Persistent URL: http://doi.org/10.26869/TI.100.2[http://doi.org/10.26869/TI.100.2]* +
-*Authors: Nicholas Roy* +
-*Publication Date: February 19, 2020* +
+*Authors: Nicole Roy* +
+*Publication Date: February 24, 2021* +
 *Sponsor: Vice President, Internet2 Trust and Identity Services* +
 *Superseded documents: http://doi.org/10.26869/TI.100.1[http://doi.org/10.26869/TI.100.1]* +
-*Proposed future review date: February 19, 2022* +
+*Proposed future review date: February 24, 2023* +
 *Subject tags: security, incident, trust, identity, incommon, services*
 
-*© 2020 Internet2* +
+*© 2021 Internet2* +
 *This work is licensed under a https://creativecommons.org/licenses/by/4.0/[Creative Commons Attribution 4.0 International License.]*
 
 === Change Log
@@ -27,17 +27,18 @@
 |===
 |Status|Change|Date|Version|Approved by
 
-|Draft|First version to InCommon Steering|October 21, 2016|0.6|Nicholas Roy
-|Draft|Added example of “upstream provider” in Scope section|October 26, 2016|0.7|Nicholas Roy
-|Draft|Added information about vulnerability disclosure to scope and contact sections, acknowledged TIER Security and Audit Working Group input|November 2, 2016|0.8|Nicholas Roy
-|Draft|Added contact information|January 11, 2017|0.9|Nicholas Roy
-|Prepublication|Added governing language reference|January 19, 2017|1.0|Nicholas Roy
-|Publication|Revisions from Internet2 General Counsel|January 30, 2017|1.1|Nicholas Roy
-|Publication|Revisions to fix typos and add document repository information|February 27, 2018|1.2|Nicholas Roy
-|Draft|Support other InCommon services|July 15, 2019|1.3|Nicholas Roy
-|Draft|Changed from InCommon to Internet2 Trust and Identity Services|September 5, 2019|1.4|Nicholas Roy
-|Draft|Added language about who can declare an incident|September 26, 2019|1.5|Nicholas Roy
-|Publication|Added information about PGP key usage|February 19, 2020|1.6|Nicholas Roy|
+|Draft|First version to InCommon Steering|October 21, 2016|0.6|Nicole Roy
+|Draft|Added example of “upstream provider” in Scope section|October 26, 2016|0.7|Nicole Roy
+|Draft|Added information about vulnerability disclosure to scope and contact sections, acknowledged TIER Security and Audit Working Group input|November 2, 2016|0.8|Nicole Roy
+|Draft|Added contact information|January 11, 2017|0.9|Nicole Roy
+|Prepublication|Added governing language reference|January 19, 2017|1.0|Nicole Roy
+|Publication|Revisions from Internet2 General Counsel|January 30, 2017|1.1|Nicole Roy
+|Publication|Revisions to fix typos and add document repository information|February 27, 2018|1.2|Nicole Roy
+|Draft|Support other InCommon services|July 15, 2019|1.3|Nicole Roy
+|Draft|Changed from InCommon to Internet2 Trust and Identity Services|September 5, 2019|1.4|Nicole Roy
+|Draft|Added language about who can declare an incident|September 26, 2019|1.5|Nicole Roy
+|Publication|Added information about PGP key usage|February 19, 2020|1.6|Nicole Roy
+|Publication|Updated security hotline phone number|February 24, 2021|1.7|Nicole Roy|
 |===
 
 <<<
@@ -83,10 +84,10 @@ A computer security Incident is: A violation or imminent threat of violation of 
 
 Any party may make the CSIRT aware of a relevant security incident or disclosure via one of the following mechanisms (available 24x7x365)
 
-. *_Call this number: +1 734 352 7045 (PREFERRED)_*
+. *_Call this number: +1 734-913-4259 and press "9" when prompted_*
 . *_Send an email to: security@incommon.org_*
 
-*_NOTE: Outside of normal US business hours, it may take up to 12 hours for staff to be notified of your email.  In critical emergencies, please call the phone number above, if possible._*
+*_NOTE: Outside of normal US business hours, it may take up to 12 hours for staff to be notified of your email or phone call._*
 
 *_Inquiries from any law enforcement agency regarding a security incident, including formal legal process such as subpoenas and warrants, must be directed to the General Counsel of Internet2._*
 
